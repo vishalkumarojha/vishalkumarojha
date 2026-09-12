@@ -32,8 +32,8 @@
 $ whoami --verbose
 
   name        : Vishal Kumar Ojha
-  role        : CSE @ VIT Bhopal  ·  Cybersecurity Specialization
-  currently   : reverse-engineering malicious GitHub repos for my capstone
+  role        : CSE @ VIT Bhopal  ·  
+  currently   : reverse-engineering malicious GitHub repos 
   building    : full-stack systems that don't fall over at scale
   shipped     : IEEE paper · a SaaS company · a fest portal with 2.2M interactions
   fun_fact    : I've spent more time reading other people's package.json
